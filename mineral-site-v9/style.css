@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  background: black;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#container {
+  display: flex;
+  height: 100vh;
+}
+
+#leftPanel {
+  width: 250px;
+  background: #111;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #333;
+}
+
+#leftPanel h2 {
+  margin: 20px 0 10px;
+  font-size: 18px;
+  color: #fff;
+}
+
+#leftPanel ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#leftPanel li {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #222;
+  color: #fff;
+}
+
+#leftPanel li:hover {
+  background: #222;
+}
+
+#leftPanel li.active {
+  background: #444;
+}
+
+#main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+video {
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+}
